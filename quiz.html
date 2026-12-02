@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CampusConnect | Knowledge Check</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">CampusConnect <small>Cybersecurity awareness demonstration</small></div><nav><a href="index.html">Home</a><a href="learn.html">Learn</a><a href="quiz.html">Knowledge Check</a></nav></header>
+<main><div class="kicker">Page 3 · Knowledge check</div><h1>Would you spot the warning sign?</h1>
+<p>Choose the safest response to this fictional message: “Your student account will be disabled in 30 minutes. Click this unfamiliar link and sign in immediately.”</p>
+<form id="quiz">
+<label for="answer">What should you do?</label>
+<select id="answer" required><option value="">Choose an answer</option><option value="a">Click quickly so the account is not disabled</option><option value="b">Reply with your password to confirm your identity</option><option value="c">Avoid the link and verify the notice through the university's known official website or IT contact</option></select>
+<button type="submit">Check answer</button>
+</form><div id="feedback" role="status"></div>
+<div class="notice"><strong>Privacy:</strong> Your selection is checked only in this browser. It is not sent or stored.</div>
+<a class="button secondary" href="learn.html">Review warning signs</a><a class="button" href="index.html">Back home</a>
+</main><footer>Fictional educational project · No tracking · No data collection</footer>
+<script>
+document.getElementById('quiz').addEventListener('submit',function(e){
+ e.preventDefault();const box=document.getElementById('feedback');box.style.display='block';
+ box.textContent=document.getElementById('answer').value==='c'?'Correct. Verify unexpected account warnings through a trusted channel, not the message link.':'Not quite. The safest choice is to avoid the link and verify through a known official channel.';
+});
+</script></body></html>
